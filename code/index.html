@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="left">
+        <h1>Desserts</h1>
+        <div class="item-container">
+<!-- 
+            <div class="item-card">
+                <div class="card-wraper">
+                    <img src="/assets/images/image-waffle-desktop.jpg" alt="">
+                    <button class="add-to-card hide">
+                        <img src="/assets/images/icon-add-to-cart.svg" alt="">
+                        <span>Add to Cart</span>
+                    </button>
+                    <div class="item-qty">
+                        <span><img src="/assets/images/icon-decrement-quantity.svg" alt=""></span>
+                        <span>2</span>
+                        <span><img src="/assets/images/icon-increment-quantity.svg" alt=""></span>
+                    </div>
+                    <p class="catagory">Waffle</p>
+                    <p class="name">Waffle with Berries</p>
+                    <p class="price">$5.60 </p>
+                </div>
+            </div>
+
+            <div class="item-card">
+                <div class="card-wraper">
+                    <img src="/assets/images/image-waffle-desktop.jpg" alt="">
+                    <button class="add-to-cart">
+                        <img src="/assets/images/icon-add-to-cart.svg" alt="">
+                        Add to Cart
+                    </button>
+                    <p class="catagory">Waffle</p>
+                    <p class="name">Waffle with Berries</p>
+                    <p class="price">$5.60 </p>
+                </div>
+            </div>
+
+            <div class="item-card">
+                <div class="card-wraper">
+                    <img src="/assets/images/image-waffle-desktop.jpg" alt="">
+                    <button class="add-to-card">
+                        <img src="/assets/images/icon-add-to-cart.svg" alt="">
+                        Add to Cart
+                    </button>
+                    <p class="catagory">Waffle</p>
+                    <p class="name">Waffle with Berries</p>
+                    <p class="price">$5.60 </p>
+                </div>
+            </div> -->
+
+
+        </div>
+    </div>
+    <div class="right">
+        <div class="empty-cart hide">
+            <h2>Your Cart (<span>0</span>)</h2>
+            <img src="/assets/images/illustration-empty-cart.svg" alt="">
+            <p>Your added items will appear here</p>
+        </div>
+        <div class="cart">
+            <h2>Your Cart (<span>4</span>)</h2>
+            <div class="strip-container">
+
+                <div class="order-strip">
+                    <p class="item-name">Classic Tiramisu</p>
+                    <p class="pricing">
+                        <span class="product-qty">2x</span>
+                        <span class="unit-price">@$5.60</span>
+                        <span class="total-price">@$9.60</span>
+                    </p>
+                    <img src="/assets/images/icon-remove-item.svg" alt="">
+                </div>
+                <div class="order-strip">
+                    <p class="item-name">Classic Tiramisu</p>
+                    <p class="pricing">
+                        <span class="product-qty">2x</span>
+                        <span class="unit-price">@$5.60</span>
+                        <span class="total-price">@$9.60</span>
+                    </p>
+                    <img src="/assets/images/icon-remove-item.svg" alt="">
+                </div>
+                <div class="order-strip">
+                    <p class="item-name">Classic Tiramisu</p>
+                    <p class="pricing">
+                        <span class="product-qty">2x</span>
+                        <span class="unit-price">@$5.60</span>
+                        <span class="total-price">@$9.60</span>
+                    </p>
+                    <img src="/assets/images/icon-remove-item.svg" alt="">
+                </div>
+
+            </div>
+            <div class="total-order">
+                <span>Order Total</span>
+                <span class="total-order-price">$46.6</span>
+            </div>
+            <div class="carbon-neutral">
+                <img src="/assets/images/icon-carbon-neutral.svg" alt="">
+                <span>This is a <strong>carbon-neutral</strong> delivery</span>
+
+            </div>
+            <button class="confirm-order-btn">Confirm Order</button>
+        </div>
+    </div>
+    <div class="order-confirmation hide">
+
+        <div class="wraper">
+            <img src="/assets/images/icon-order-confirmed.svg" alt="">
+            <h2>Order Confirmed</h2>
+        <p>Hope you will enjoy your food!</p>
+        <div class="ordered-items">
+            <div class="strip">
+                <img src="/assets/images/image-macaron-thumbnail.jpg" alt="">
+
+                <div class="wraper">
+                    <p class="item-name">Classic Tiramisu</p>
+                    <p class="pricing">
+                        <span class="product-qty">2x</span>
+                        <span class="unit-price">@$5.60</span>
+                    </div>
+                    <div class="total-price">@$9.60</div>
+                </div>                
+            <div class="strip">
+                <img src="/assets/images/image-macaron-thumbnail.jpg" alt="">
+
+                <div class="wraper">
+                    <p class="item-name">Classic Tiramisu</p>
+                    <p class="pricing">
+                        <span class="product-qty">2x</span>
+                        <span class="unit-price">@$5.60</span>
+                    </div>
+                    <div class="item-total">@$9.60</div>
+                </div>                
+            <div class="strip">
+                <img src="/assets/images/image-macaron-thumbnail.jpg" alt="">
+
+                <div class="wraper">
+                    <p class="item-name">Classic Tiramisu</p>
+                    <p class="pricing">
+                        <span class="product-qty">2x</span>
+                        <span class="unit-price">@$5.60</span>
+                    </div>
+                    <div class="total-price">@$9.60</div>
+                </div>                
+            </div>
+            <div class="total-order-showcase">
+                <span>Order Total</span>
+                <span class="total-order-price">$46.6</span>
+            </div>
+        </div>
+        <button>Start New Orders</button>
+
+
+    </div>
+    <div class="overlay hide"></div>
+</body>
+<script type="module" src="/code/scripts/script.js"></script>
+<script type="module" src="/code/scripts/data.js"></script>
+<script type="module" src="/code/scripts/cart.js"></script>
+
+</html>
